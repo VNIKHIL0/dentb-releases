@@ -5,20 +5,20 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v1.1.2%20Stable-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Release"></a>
+  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/latest"><img src="https://img.shields.io/badge/Release-v1.1.4%20Stable-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Release"></a>
   <a href="#-android-installation"><img src="https://img.shields.io/badge/Android-8.0%2B%20(Direct%20APK)-34d399?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
-  <a href="#-windows-installation"><img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64%20ZIP)-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"></a>
+  <a href="#-windows-installation"><img src="https://img.shields.io/badge/Windows-Setup%20(.exe)%20%2F%20ZIP-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Windows"></a>
   <img src="https://img.shields.io/badge/Security-HIPAA%20%26%20DPDP-818cf8?style=for-the-badge&logo=shield&logoColor=white" alt="Security">
   <img src="https://img.shields.io/badge/Database-Offline--First%20SQLite-f59e0b?style=for-the-badge&logo=sqlite&logoColor=white" alt="Database">
 </p>
 
 <p align="center">
-  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.2/DentB-Android-v1.1.2.apk">
-    <img src="https://img.shields.io/badge/⬇️%20Download%20APK%20(92.4%20MB)-Android%20Mobile%20%26%20Tablet-2e7d32?style=for-the-badge&logo=android&logoColor=white" height="42">
+  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.4/DentB-Android-v1.1.4.apk">
+    <img src="https://img.shields.io/badge/⬇️%20Download%20APK%20(92%20MB)-Android%20Mobile%20%26%20Tablet-2e7d32?style=for-the-badge&logo=android&logoColor=white" height="42">
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.2/DentB-Windows-x64.zip">
-    <img src="https://img.shields.io/badge/⬇️%20Download%20ZIP%20(28.7%20MB)-Windows%2010%20%2F%2011%20(x64)-0284c7?style=for-the-badge&logo=windows&logoColor=white" height="42">
+  <a href="https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.4/DentB-Windows-Setup-v1.1.4.exe">
+    <img src="https://img.shields.io/badge/💻%20Windows%20Installer%20(.exe)-Windows%2010%20%2F%2011%20(x64)-0284c7?style=for-the-badge&logo=windows&logoColor=white" height="42">
   </a>
   &nbsp;&nbsp;
   <a href="https://dentb-landingpage.vnikhilpatil.workers.dev" target="_blank" rel="noopener noreferrer">
@@ -35,10 +35,11 @@
 
 | Platform | Target Architecture | Package Type | Package Size | 1-Click Direct Download | Security Check |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Android** | `arm64-v8a`, `armeabi-v7a`, `x86_64` | Standalone `.apk` | **92.4 MB** | [⬇️ **Download APK (Direct)**](https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.2/DentB-Android-v1.1.2.apk) | [Verified SHA-256](#-package-integrity--checksums) |
-| **Windows** | `x86_64` (64-bit Windows 10/11) | Portable `.zip` (`DentB.exe`) | **28.7 MB** | [⬇️ **Download ZIP (Direct)**](https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.2/DentB-Windows-x64.zip) | [Verified SHA-256](#-package-integrity--checksums) |
+| **Windows (Installer)** | `x86_64` (64-bit Windows 10/11) | **Setup Wizard (`.exe`)** | **~20.4 MB** | [💻 **Download Windows Setup (.exe)**](https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.4/DentB-Windows-Setup-v1.1.4.exe) | Verified SHA-256 |
+| **Android** | `arm64-v8a`, `armeabi-v7a`, `x86_64` | Standalone `.apk` | **~92 MB** | [📱 **Download APK (Direct)**](https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.4/DentB-Android-v1.1.4.apk) | Verified SHA-256 |
+| **Windows (Portable)** | `x86_64` (64-bit Windows 10/11) | Portable `.zip` | **~28 MB** | [📦 **Download ZIP (Portable)**](https://github.com/VNIKHIL0/dentb-releases/releases/download/v1.1.4/DentB-Windows-x64.zip) | Verified SHA-256 |
 
-👉 **Release Hub on GitHub:** [**DentB Production Release v1.1.2**](https://github.com/VNIKHIL0/dentb-releases/releases/tag/v1.1.2)
+👉 **Release Hub on GitHub:** [**DentB Production Release v1.1.4**](https://github.com/VNIKHIL0/dentb-releases/releases/tag/v1.1.4)
 
 ---
 
